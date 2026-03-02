@@ -1,0 +1,7 @@
+Relatório: {{titulo}}
+Data: {{data}}
+Responsável: {{responsavel}}
+
+{{texto}}
+
+Total: R$ {{valor}}

@@ -1,0 +1,6 @@
+Olá, {{destinatario}}!
+
+{{texto}}
+
+Status: {{status}}
+Referência: {{referencia}}

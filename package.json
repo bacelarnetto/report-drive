@@ -1,0 +1,21 @@
+{
+  "name": "report-drive",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "test": "node --env-file=.env index.js",
+    "auth": "node --env-file=.env auth.js",
+    "server": "node --env-file=.env server.js",
+    "dev": "nodemon --env-file=.env server.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "express": "^5.2.1",
+    "google-auth-library": "^9.4.0",
+    "multer": "^2.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
